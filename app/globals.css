@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+:root {
+  --cool-primary: #00b4d8;
+  --cool-secondary: #90e0ef;
+  --cool-accent: #ffd166;
+  --cool-background: #f8f9fa;
+  --cool-text: #023047;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--cool-background);
+  color: var(--cool-text);
+  font-family: Arial, Helvetica, sans-serif;
+}
