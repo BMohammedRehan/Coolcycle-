@@ -1,24 +1,28 @@
-# Challenge Status
+# CoolCycle Project Status
 
-## Challenge 01 — Project Skeleton
+## Current Challenge
 
-Status: STARTED
+**Challenge 03 — Landing Experience**
 
-Completed:
-- Repository structure
-- App route groups
-- API route placeholders
-- Component folders
-- Feature modules
-- Shared library folders
-- Test folders
-- Documentation structure
-- Environment template
-- Git ignore rules
-- Initial CoolCycle home shell
+### Completed
+- Challenge 01 — Project Foundation
+- Challenge 02 — CoolGlass Premium Design System
+- Challenge 03 — Premium landing page foundation
 
-Pending:
-- npm dependency installation (registry connection currently timing out)
-- Supabase project connection
-- Design system implementation
-- Feature implementation
+### Challenge 03 scope
+- Responsive sticky navigation with mobile menu
+- Hero product story
+- Animated AC visual
+- Trust indicators
+- Business metrics strip
+- CoolBrain AC recommendation interaction
+- New AC product showcase
+- Service cards
+- Used AC marketplace CTA
+- Why CoolCycle value proposition
+- Final conversion CTA
+- Light/dark theme continuation
+- Reduced-motion support
+
+### Next
+Challenge 04 — Shop: catalog, filters, product details, cart.
